@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1",
+    "title": "Slope",
+    "genre": "Arcade",
+    "image": "https://images.crazygames.com/games/slope/cover-1588696016186.png?auto=format,compress&q=75&cs=strip",
+    "iframeUrl": "https://www.crazygames.com/embed/slope"
+  },
+  {
+    "id": "2",
+    "title": "1v1.LOL",
+    "genre": "Shooter",
+    "image": "https://images.crazygames.com/games/1v1-lol/cover-1603211516104.png?auto=format,compress&q=75&cs=strip",
+    "iframeUrl": "https://www.crazygames.com/embed/1v1-lol"
+  },
+  {
+    "id": "3",
+    "title": "Shell Shockers",
+    "genre": "Shooter",
+    "image": "https://images.crazygames.com/games/shellshockersio/cover-1593593344600.png?auto=format,compress&q=75&cs=strip",
+    "iframeUrl": "https://www.crazygames.com/embed/shellshockersio"
+  },
+  {
+    "id": "4",
+    "title": "Subway Surfers",
+    "genre": "Endless Runner",
+    "image": "https://images.crazygames.com/games/subway-surfers/cover-1669282361132.png?auto=format,compress&q=75&cs=strip",
+    "iframeUrl": "https://www.crazygames.com/embed/subway-surfers"
+  },
+  {
+    "id": "5",
+    "title": "Moto X3M",
+    "genre": "Racing",
+    "image": "https://images.crazygames.com/games/moto-x3m/cover-1586174003050.png?auto=format,compress&q=75&cs=strip",
+    "iframeUrl": "https://www.crazygames.com/embed/moto-x3m"
+  },
+  {
+    "id": "6",
+    "title": "Smash Karts",
+    "genre": "Racing",
+    "image": "https://images.crazygames.com/games/smash-karts/cover-1587034608306.png?auto=format,compress&q=75&cs=strip",
+    "iframeUrl": "https://www.crazygames.com/embed/smash-karts"
+  },
+  {
+    "id": "7",
+    "title": "Retro Bowl",
+    "genre": "Sports",
+    "image": "https://images.crazygames.com/games/retro-bowl/cover-1645004652277.png?auto=format,compress&q=75&cs=strip",
+    "iframeUrl": "https://www.crazygames.com/embed/retro-bowl"
+  },
+  {
+    "id": "8",
+    "title": "BasketBros",
+    "genre": "Sports",
+    "image": "https://images.crazygames.com/games/basketbros-io/cover-1594998777174.png?auto=format,compress&q=75&cs=strip",
+    "iframeUrl": "https://www.crazygames.com/embed/basketbros-io"
+  }
+]

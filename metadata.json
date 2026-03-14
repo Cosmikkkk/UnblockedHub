@@ -1,0 +1,5 @@
+{
+  "name": "Unblocked Games Hub",
+  "description": "A basic unblocked games website storing games as iframes.",
+  "requestFramePermissions": []
+}
